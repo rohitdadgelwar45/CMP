@@ -1,0 +1,348 @@
+function getDesignationCd()
+{
+	return document.getElementById('agentDetails_designationCd').value;
+}
+
+function getBaseAgentId()
+{
+	return document.getElementById('movement_agentId').value;
+}
+function getMovementType()
+{
+	return document.getElementById('movement_movementTypeCd').value;
+}
+function getChannelCd()
+{
+	return document.getElementById('agentDetails_channelCd').value;
+}
+function getParentAgencyId()
+{
+	return document.getElementById('agentDetails_parentAgencyId').value;
+}
+
+function getMovementSeq()
+{
+	return document.getElementById('movement_id').value;
+}
+
+function movement_movementTypeCd_func(obj) {
+	
+	var movementType = getMovementType();
+	if(movementType != '')
+	{
+		setFieldReadOnly(document.getElementById('movement_agentId'),false);
+		setFieldReadOnly(document.getElementById('movement_changeType'),false);
+		document.getElementById('btnagent').disabled =false;
+	}
+	else
+	{
+		setFieldReadOnly(document.getElementById('movement_agentId'),true);
+		setFieldReadOnly(document.getElementById('movement_changeType'),false);
+		document.getElementById('btnagent').disabled =true;
+	}
+}
+
+
+function agentExtraDetails(obj,str,doValidation)
+{
+	  if (obj.value != '') { 
+		     if (doValidation != '' || doValidation != 'undefined') {      
+		    	 doValidation = false; 
+			 }   
+		  var supervisorType  = null ;  
+		  var baseAgentId  = getBaseAgentId(); 
+		  var movementType  = getMovementType(); 
+		  var movementSeq=getMovementSeq();
+		  var params ='agentId=' + obj.value+'&doValidation='+doValidation+'&baseAgentId='+baseAgentId+'&baseAgentId='+baseAgentId+'&movementType='+movementType+'&supervisorType='+supervisorType+'&movementSeq='+movementSeq+'&categoryCd=AGENT';
+		  var loader = fireAjax.postSync('/systemcommon/GetBasicAgentController.run?mode=EXECUTE', params);  
+        var xml_doc = loader.xmlDoc.responseXML;
+        if (xml_doc.documentElement == null) {
+              alert('Intermediary Code ' + obj.value + ' does not exist');
+              obj.value = '';
+              setAgentExtraDetailsFields();
+        }
+        if (xml_doc != null && xml_doc.documentElement != null) {
+              var x = xml_doc.documentElement.childNodes;
+              if (x != null) {
+                    for ( var i = 0; i < x.length; i++) {
+                          try {
+                                if (x[i].nodeName != "#text") {
+                                      if (xml_doc.getElementsByTagName(x[i].nodeName)[0].childNodes[0] != null) {
+                                            nodeValue = xml_doc.getElementsByTagName(x[i].nodeName)[0].childNodes[0].nodeValue;
+                                            if (x[i].nodeName == 'exceptionMessage')
+                                            {
+                                               alert('Error: '+nodeValue);
+                                               obj.value = '';
+                                               setAgentExtraDetailsFields();
+                                            }
+                                            else
+                                            {
+	                                            if (x[i].nodeName == 'employeeCd')
+	                                            {
+	                                                  document.getElementById('agentDetails_employeeCd').value = nodeValue;
+	                                            }
+	                                            else if (x[i].nodeName == 'channelCd')
+	                                            {
+	                                                  document.getElementById('agentDetails_channelCd').value = nodeValue;
+	                                            }
+	                                            else if (x[i].nodeName == 'parentAgencyId')
+	                                            {
+	                                                  document.getElementById('agentDetails_parentAgencyId').value = nodeValue;
+	                                            }
+	                                            else if (x[i].nodeName == 'branchId')
+	                                            {
+	                                                  document.getElementById('agentDetails_branchId').value = nodeValue;
+	                                            }
+	                                            else if (x[i].nodeName == 'intermedSubCatCd')
+	                                            {
+	                                                  document.getElementById('agentDetails_intermedSubCatCd').value = nodeValue;
+	                                            }
+	                                            else if (x[i].nodeName == 'intermedCatCd')
+	                                            {
+	                                                  document.getElementById('agentDetails_intermedCatCd').value = nodeValue;
+	                                            }
+                                            }
+                                      }
+                                }
+                          } catch (e) {
+                          }
+                    }
+              }
+        }
+  }
+  else
+	  setAgentExtraDetailsFields();
+}
+function setAgentExtraDetailsFields(){
+
+    document.getElementById('agentDetails_channelCd').value = '';
+    document.getElementById('agentDetails_parentAgencyId').value = '';
+    document.getElementById('agentDetails_branchId').value = '';
+    document.getElementById('agentDetails_employeeCd').value = '';
+	document.getElementById('agentDetails_intermedSubCatCd').value = '';
+	
+}
+
+function loadMovement() {
+	
+	var movementType = document.getElementById('movement_movementTypeCd');
+	var agentId = document.getElementById('movement_agentId');
+	var changeType = document.getElementById('movement_changeType').value;
+	var intermedCatCd= document.getElementById('agentDetails_intermedCatCd').value;
+	var intermedSubCatCd= 	 document.getElementById('agentDetails_intermedSubCatCd').value;
+	if(changeType=='' || changeType==null ||changeType =='null')
+	{
+		alert('Type of Change is Mandatory');
+		return false;
+	
+	}
+	if(agentId.value=='' || agentId.value==null ||agentId.value=='null')
+	{
+		alert('Entity Code is Mandatory');
+		return false;
+	
+	}
+	
+	if(!validateField(movementType,null,null,true,false) )
+	{
+		return false;
+	}
+	if(!validateField(agentId,null,null,true,false))
+	{
+		return false;
+	}
+	if (changeType=='RESIDENTIALADDRESS' && ((intermedCatCd =='AGENT' && intermedSubCatCd=='CORPORATE') || intermedSubCatCd=='BRANCH' || intermedSubCatCd=='GA' //|| intermedSubCatCd=='EMPLOYEE' -- commented as per CHL Requirement 
+		|| intermedSubCatCd=='ADMINAGENCY' || intermedSubCatCd=='PARTNERAGENCY' || intermedSubCatCd=='COMPANYAGENCY'))
+	{
+		alert('Residential Address Details change is not applicable for '+intermedCatCd);
+		return false;
+	}
+	else if(changeType=='EMPLOYMENTDETAILS' && ((intermedCatCd =='AGENT' && intermedSubCatCd=='CORPORATE') || intermedSubCatCd=='BRANCH' || intermedSubCatCd=='GA' || intermedSubCatCd=='EMPLOYEE'
+		|| intermedSubCatCd=='ADMINAGENCY' || intermedSubCatCd=='PARTNERAGENCY' || intermedSubCatCd=='COMPANYAGENCY'))
+	{
+		alert('Employment Details change is not applicable for '+intermedSubCatCd);
+		return false;
+	}
+	else if(changeType=='EMERGENCYCONTACT' && ((intermedCatCd =='AGENT' && intermedSubCatCd=='CORPORATE') || intermedSubCatCd=='BRANCH' || intermedSubCatCd=='GA' || intermedSubCatCd=='EMPLOYEE'
+		|| intermedSubCatCd=='ADMINAGENCY' || intermedSubCatCd=='PARTNERAGENCY' || intermedSubCatCd=='COMPANYAGENCY'))
+	{
+		alert('Emergency Contact Details change is not applicable for '+intermedSubCatCd);
+		return false;
+	}
+	else if(changeType=='CHANGETRAINGING' && ((intermedCatCd =='AGENT' && intermedSubCatCd=='CORPORATE') || intermedSubCatCd=='BRANCH' || intermedSubCatCd=='GA' || intermedSubCatCd=='EMPLOYEE'
+		|| intermedSubCatCd=='ADMINAGENCY' || intermedSubCatCd=='PARTNERAGENCY' || intermedSubCatCd=='COMPANYAGENCY'))
+	{
+		alert('Training Details change is not applicable for '+intermedSubCatCd);
+		return false;
+	}
+	else if(changeType=='CHANGEEXAM' && ((intermedCatCd =='AGENT' && intermedSubCatCd=='CORPORATE') || intermedSubCatCd=='BRANCH' || intermedSubCatCd=='GA' || intermedSubCatCd=='EMPLOYEE'
+		|| intermedSubCatCd=='ADMINAGENCY' || intermedSubCatCd=='PARTNERAGENCY' || intermedSubCatCd=='COMPANYAGENCY'))
+	{
+		alert('Exam Details change is not applicable for '+intermedSubCatCd);
+		return false;
+	}
+	else if (intermedSubCatCd=='BRANCH' && changeType=='CHANGEIDENTITY' || intermedSubCatCd=='EMPLOYEE' && changeType=='CHANGEIDENTITY') // Added condition for Employee as per CHL Requirement 
+	{
+		alert('Identity Details is not captured for Branch or Employee');
+		return false;
+	}
+	else if (changeType=='CHANGEDLICENSE' && (intermedSubCatCd=='BRANCH' || intermedSubCatCd=='GA' || intermedSubCatCd=='EMPLOYEE') )
+	{
+		alert('License Details change is not applicable for '+intermedSubCatCd);
+		return false;
+	}
+	callShowLoaderById(); 
+	
+	document.NonHierarchyAgentMovement.action = '/systemcommon/NonHierarchyAgentMovement.run?mode=INIT';
+	//document.getElementById('mode').value='INIT';
+	setFieldsDisable();
+	document.NonHierarchyAgentMovement.submit();
+	// If user selected Document Details change type, render the client-side panel to capture 3 document records
+	try {
+		if(changeType == 'CHANGEDOCUMENT') {
+			renderDocumentDetailsPanel('AgentNonHierarchMovt_div');
+		}
+	} catch(e) {}
+}
+
+// Reuse the same render helper as other movement logic; if it doesn't exist, define a minimal one
+if(typeof renderDocumentDetailsPanel !== 'function') {
+	function renderDocumentDetailsPanel(containerId) {
+		try {
+			var container = (typeof containerId === 'string') ? document.getElementById(containerId) : containerId;
+			if(!container) return;
+			if(document.getElementById('documentDetailsPanel')) return;
+			// Try loading server-side JSP fragment that uses custom tag
+			try {
+				var loader = fireAjax.postSync('/jsp/hierarchyui/DocumentDetailsRender_Sym2.jsp', '');
+				var result = loader.xmlDoc.responseText;
+				if(result && result.length>0) {
+					container.insertAdjacentHTML('beforeend', result);
+					return;
+				}
+			} catch(e) {}
+			var html = '';
+			html += '<div id="documentDetailsPanel" style="border:1px solid #ddd;padding:10px;margin-top:10px;background:#fafafa;">';
+			html += '<h3 style="margin-top:0">Document Details</h3>';
+			html += '<table style="width:100%;border-collapse:collapse;">';
+			html += '<tr style="font-weight:bold;background:#f0f0f0;"><td style="padding:6px;width:25%">Document Category</td><td style="padding:6px;width:35%">Document Name</td><td style="padding:6px;width:20%">Document Received Date</td><td style="padding:6px;width:20%">Document Status</td></tr>';
+			for(var i=1;i<=3;i++){
+				html += '<tr id="docRow'+i+'">';
+				html += '<td style="padding:6px"><input type="text" id="docCategory'+i+'" name="docCategory'+i+'" style="width:95%"/></td>';
+				html += '<td style="padding:6px"><input type="text" id="docName'+i+'" name="docName'+i+'" style="width:95%"/></td>';
+				html += '<td style="padding:6px"><input type="date" id="docReceivedDt'+i+'" name="docReceivedDt'+i+'" style="width:95%"/></td>';
+				html += '<td style="padding:6px"><select id="docStatus'+i+'" name="docStatus'+i+'" style="width:98%"><option value="">--Select--</option><option value="RECEIVED">Received</option><option value="PENDING">Pending</option><option value="REJECTED">Rejected</option></select></td>';
+				html += '</tr>';
+			}
+			html += '</table>';
+			html += '</div>';
+			container.insertAdjacentHTML('beforeend', html);
+		} catch(e) {}
+	}
+}
+function setExtraDetails(ChannelCd,parentAgencyCd,branchCd,intermedSubCatCd)
+{
+	 document.getElementById('agentDetails_channelCd').value = ChannelCd;
+	 document.getElementById('agentDetails_parentAgencyId').value = parentAgencyCd;
+	 document.getElementById('agentDetails_branchId').value = branchCd;
+	 document.getElementById('agentDetails_intermedSubCatCd').value = intermedSubCatCd;
+	 if (intermedSubCatCd=='BRANCH')
+	 document.getElementById('agentDetails_intermedCatCd').value = "BRANCH";
+	 if (intermedSubCatCd=='AGENT' || intermedSubCatCd=='EMPLOYEE' || intermedSubCatCd=='CORPORATE' || intermedSubCatCd=='SP' || intermedSubCatCd =='DUMMY')
+		 document.getElementById('agentDetails_intermedCatCd').value = "AGENT";
+	 else
+		 document.getElementById('agentDetails_intermedCatCd').value = "AGENCY";
+}
+
+function callPopUp()
+{
+	var url = document.getElementById('serviceURL').value;
+	var agentIdVal = getBaseAgentId();
+	var agentId = document.getElementById('movement_agentId');
+	if(agentIdVal=='' || agentIdVal==null ||agentIdVal =='null')
+	{
+		alert('Entity Code is Mandatory');
+		return false;
+	
+	}
+	else
+	{
+	var action = url+'/systemcommon/HierarchyGraphAgentController.run?hierarchygraph=YES&amp;id=' + agentIdVal;
+     addTab('hierarchyDetails','Hierarchy Details - '+agentIdVal, action);
+		
+	}	
+}
+
+function loadMovementType(movementType)
+{
+	if (movementType =='NONHIERARCHICAL')
+	{
+		loadLookupData('NONHIERARCHYCHANGES', '','',sel_movement_movementTypeCd, false);
+	}
+}
+
+function setFieldsDisable()
+{
+	var movementType = document.getElementById('movement_movementTypeCd').value;
+	var changeType= document.getElementById('movement_changeType').value;
+	
+	if(changeType!='')
+	{
+		
+		setFieldReadOnly(document.getElementById('movement_movementTypeCd'),true);
+		//document.getElementById('btnagent').disabled =true;
+		//document.getElementById('proceed').disabled =true;
+		setFieldReadOnly(document.getElementById('movement_agentId'),true);
+		setFieldReadOnly(document.getElementById('movement_changeType'),true);
+	}
+	else
+	{
+		setFieldReadOnly(document.getElementById('movement_agentId'),true);
+		//document.getElementById('btnagent').disabled =true;
+		setFieldReadOnly(document.getElementById('movement_changeType'),true);
+	}
+	if(document.getElementById('movement_agentId').value != '')
+	{
+		//document.getElementById('btnagent').disabled =true;
+		setFieldReadOnly(document.getElementById('movement_agentId'),true);
+		setFieldReadOnly(document.getElementById('movement_changeType'),true);
+	}
+}
+
+function viewAgentAudit()
+{
+	
+	var entityguid = document.getElementById("movement_guid").value;
+	
+	if(entityguid != null){
+		
+		viewPopup('Party','/systemcommon/AgentAuditSearchController.run?mode=EXECUTE&searchID=1216&entityGuid='+entityguid,20,30,800,500 );
+	}
+	
+	
+	
+	
+}
+function checkValidAgent()
+{
+	var agentId=document.getElementById('movement_agentId').value;
+	var params ='agentId=' + agentId;
+	if(agentId!= '' && agentId!= null){
+    var loader = fireAjax.postSync('/systemcommon/GetBasicAgentController.run?mode=EXECUTE', params);  
+    var xml_doc = loader.xmlDoc.responseXML;
+    if (xml_doc.documentElement == null) {
+          alert('Agent Id ' + document.getElementById('movement_agentId').value + ' does not exist');
+          document.getElementById('movement_agentId').value = '';
+    }
+	}
+}
+
+function fieldBlur(obj) {
+	var id = obj.id;
+	try {
+		eval(id + '_blurFunc(obj)');
+	} catch (e) {
+	}
+	if(obj.id == 'movement_agentId')
+		checkValidAgent();
+}

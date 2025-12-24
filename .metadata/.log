@@ -1,0 +1,1638 @@
+!SESSION 2025-12-22 23:26:08.704 -----------------------------------------------
+eclipse.buildId=4.37.0.20250905-1455
+java.version=25.0.1
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product -data C:\Compony
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-22 23:26:16.750
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-12-22 23:26:16.971
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.31.0 (612) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-22 23:26:18.235
+!MESSAGE Logback config file: C:\Compony\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-22 23:26:27.163
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-22 23:26:27.165
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-22 23:26:27.297
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-12-22 23:26:27.470
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\Tushar Dadgelwar'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.ui.workbench 4 0 2025-12-22 23:26:28.528
+!MESSAGE Failed to obtain 'WinDefend' service state
+!STACK 0
+java.io.IOException: Process timed-out and it was attempted to forcefully terminate it
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runProcess(WindowsDefenderConfigurator.java:395)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runPowershell(WindowsDefenderConfigurator.java:369)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.isWindowsDefenderServiceRunning(WindowsDefenderConfigurator.java:302)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runExclusionCheck(WindowsDefenderConfigurator.java:159)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.lambda$0(WindowsDefenderConfigurator.java:106)
+	at org.eclipse.core.runtime.jobs.Job$2.run(Job.java:187)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:26:32.854
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.401.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:26:32.925
+!MESSAGE [Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:26:33.086
+!MESSAGE [Info]	[certificates] Removed 7 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:26:33.565
+!MESSAGE [Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:26:34.331
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:26:34.332
+!MESSAGE [Info]	[Semantic Search] Semantic search is disabled { reason: 'watchedFiles capability is not available' }
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:26:34.333
+!MESSAGE [Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-12-22 23:27:34.590
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jakartaee/application-client_9.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-12-22 23:27:34.592
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jakartaee/jobXML_2_0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-12-22 23:27:34.593
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jakartaee/beans_3_0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-12-22 23:27:34.594
+!MESSAGE The given URI https://jakarta.ee/xml/ns/jaxb/bindingschema_3_0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-12-22 23:27:34.610
+!MESSAGE The given URI https://jakarta.ee/xml/ns/validation/validation-configuration-3.0.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.wildwebdeveloper.xml 2 0 2025-12-22 23:27:34.617
+!MESSAGE The given URI http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_1.xsd from org.eclipse.jst.standard.schemas could not be resolved for local access
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:07.414
+!MESSAGE [Info]	[agentPrompt] Rendering fresh global context for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:09.433
+!MESSAGE [Info]	[fetchChat] Request 35564c85-1b31-4ce3-80f0-2d939bbea8db at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1926.5550999999978ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:10.602
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:10.604
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:11.316
+!MESSAGE [Info]	[ripgrep] Resolved ripgrep path: C:\Users\Tushar Dadgelwar\.cache\pkg\c06fa41e6fd7797bf5a2792d7d92f863d0053de673f60401971998f6b21b0fc8\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:12.202
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:13.524
+!MESSAGE [Info]	[fetchChat] Request f1a52755-b310-4180-a2c8-4d30d8276d6c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1320.7399999999907ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:13.606
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:13.606
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:14.381
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:15.957
+!MESSAGE [Info]	[fetchChat] Request 68d5c508-1f95-4328-af1e-7229c82076fb at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1571.5194999999949ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:16.935
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:16.936
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:17.100
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:19.270
+!MESSAGE [Info]	[fetchChat] Request b7248f8d-136d-45b9-8b3d-9a98002a62c5 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2178.9956999999704ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:20.132
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:20.726
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:20.801
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:22.723
+!MESSAGE [Info]	[fetchChat] Request 2dda78d3-5c4b-4336-921a-417d41a37052 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1921.193099999975ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:23.744
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:23.746
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:24.489
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:25.548
+!MESSAGE [Info]	[fetchChat] Request c84cf3f9-0abf-4a22-ac44-7ca946567fce at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1065.257500000007ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:26.123
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:26.124
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:26.213
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:27.209
+!MESSAGE [Info]	[fetchChat] Request 3675328f-4351-4f33-ba9a-68e9fa2f2baa at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1010.906100000022ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:27.918
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:27.919
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:28.010
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:29.020
+!MESSAGE [Info]	[fetchChat] Request c54dce56-2f60-4f10-9378-0c528d64b580 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1016.9719999999506ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:29.757
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:29.758
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:29.840
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:31.368
+!MESSAGE [Info]	[fetchChat] Request cccb61a9-1bb8-4798-9293-53542ad5aef2 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1580.910600000003ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:31.543
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:31.546
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:32.279
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:33.396
+!MESSAGE [Info]	[fetchChat] Request e54e16a0-3678-4561-be9f-b46d70d62c36 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1125.5324000000255ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:34.233
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:34.234
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:34.323
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:35.849
+!MESSAGE [Info]	[fetchChat] Request d5a76640-0ff0-4729-91d0-43432e72e136 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1538.6354999999749ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:36.178
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:36.179
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:36.918
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:38.004
+!MESSAGE [Info]	[fetchChat] Request 804bcd5c-1998-40e7-a2e0-28208af91b6b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1102.9098999999696ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:38.941
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:38.941
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:39.600
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:40.567
+!MESSAGE [Info]	[fetchChat] Request 5c45de49-15db-4d01-89ed-b6ec22e0ba31 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 992.7153999999864ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:41.228
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:41.229
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:41.357
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:43.601
+!MESSAGE [Info]	[fetchChat] Request d082824e-9b04-4cb7-acb5-9938823f37ab at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2278.5373000000254ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:44.953
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:44.954
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:45.089
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:33:56.877
+!MESSAGE [Info]	[fetchChat] Request 4968e812-3d09-4509-9ff8-263425372b01 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 11795.608899999992ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:16.418
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:16.418
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:16.552
+!MESSAGE [Info]	[codeMapper] Selected model: gpt-4o-instant-apply-full-ft-v66-short, Token count: 1654 for file:///c%3A/Compony/hierarchycmpui/src/com/c2lbiz/symbiosys/insurance/taglib/hierarchyui/GetPendingFranchiseMappings.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:17.293
+!MESSAGE [Info]	[fetchChat] Request 9e075f4a-1eec-40b9-a3f0-b19a2d6f6cd9 at <https://proxy.individual.githubcopilot.com/chat/completions> finished with 200 status after 860.8380999999936ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:22.278
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:24.625
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:25.284
+!MESSAGE [Info]	[fetchChat] Request 613d2541-f6b6-4e55-8cfd-335fb333ab22 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1064.9416000000201ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:26.480
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:26.481
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:26.618
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:36.195
+!MESSAGE [Info]	[fetchChat] Request be49128e-ee4d-4833-9923-e929f9ca602a at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 9596.535999999964ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:38.051
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:38.052
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:38.053
+!MESSAGE [Info]	[toolCallingLoop] Extracted shell 'cmd.exe' from run_in_terminal tool description.
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:38.053
+!MESSAGE [Info]	[CommandLineAutoApprover] Command 'mvn -f C:\Compony\hierarchycmpui\pom.xml -DskipTests=true package' is denied, reason:'Command 'mvn -f C:\Compony\hierarchycmpui\pom.xml -DskipTests=true package' has no matching auto approve entries'
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:34:38.054
+!MESSAGE [Info]	[CommandLineAutoApprover] Command 'mvn -f C:\Compony\hierarchycmpui\pom.xml -DskipTests=true package' is split into sub-commands: ["mvn -f C:\\Compony\\hierarchycmpui\\pom.xml -DskipTests=true package"]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:36:57.871
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:00.085
+!MESSAGE [Info]	[fetchChat] Request 8c9b6fad-5214-4358-bee7-c9061fb1080c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2689.437799999956ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:00.377
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:00.378
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:00.523
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn f108229f-93ea-4843-ba68-1e507f78d6c3/7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:02.701
+!MESSAGE [Info]	[fetchChat] Request 7b136391-8d53-4a2a-a6ba-1a358b4a0eb1 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2199.06110000005ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:04.117
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:04.118
+!MESSAGE [Info]	[toolCallingLoop] Extracted shell 'cmd.exe' from run_in_terminal tool description.
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:04.118
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:04.119
+!MESSAGE [Info]	[CommandLineAutoApprover] Command 'mvn -f C:\Compony\hierarchycmpui\pom.xml -DskipTests=true package' is split into sub-commands: ["mvn -f C:\\Compony\\hierarchycmpui\\pom.xml -DskipTests=true package"]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:37:04.119
+!MESSAGE [Info]	[CommandLineAutoApprover] Command 'mvn -f C:\Compony\hierarchycmpui\pom.xml -DskipTests=true package' is denied, reason:'Command 'mvn -f C:\Compony\hierarchycmpui\pom.xml -DskipTests=true package' has no matching auto approve entries'
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-22 23:37:09.051
+!MESSAGE [Info] Document is null for editor: FranchiseMappingChangeService.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-22 23:37:09.052
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Compony/hierarchycmp/src/com/c2lbiz/symbiosys/insurance/hierarchycmp/service/FranchiseMappingChangeService.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-22 23:37:10.919
+!MESSAGE [Info] Document is null for editor: PendingApprovalFranchiseMappings_Sym2.jsp
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-22 23:37:10.921
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Compony/hierarchycmpui/WebContent/jsp/hierarchyui/PendingApprovalFranchiseMappings_Sym2.jsp
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-22 23:38:37.352
+!MESSAGE [Info] Document is null for editor: GetPendingFranchiseMappings.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-22 23:38:37.353
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Compony/hierarchycmpui/src/com/c2lbiz/symbiosys/insurance/taglib/hierarchyui/GetPendingFranchiseMappings.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-22 23:44:33.126
+!MESSAGE [Info]	[agenticTurnProcessor] Cancellation requested for turn 7e3ee9bd-6c5a-426c-8638-fa5e36fb8022
+!SESSION 2025-12-23 21:35:40.766 -----------------------------------------------
+eclipse.buildId=4.37.0.20250905-1455
+java.version=25.0.1
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-23 21:36:08.763
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-12-23 21:36:09.096
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.31.0 (612) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-23 21:36:12.021
+!MESSAGE Logback config file: C:\Compony\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.ui 4 0 2025-12-23 21:36:23.642
+!MESSAGE Abnormal Workbench Condition
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-23 21:36:27.106
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-23 21:36:27.111
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-23 21:36:27.152
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-12-23 21:36:27.390
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\Tushar Dadgelwar'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.ui.workbench 4 0 2025-12-23 21:36:29.418
+!MESSAGE Failed to obtain 'WinDefend' service state
+!STACK 0
+java.io.IOException: Process timed-out and it was attempted to forcefully terminate it
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runProcess(WindowsDefenderConfigurator.java:395)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runPowershell(WindowsDefenderConfigurator.java:369)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.isWindowsDefenderServiceRunning(WindowsDefenderConfigurator.java:302)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runExclusionCheck(WindowsDefenderConfigurator.java:159)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.lambda$0(WindowsDefenderConfigurator.java:106)
+	at org.eclipse.core.runtime.jobs.Job$2.run(Job.java:187)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:36:41.048
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.401.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:36:41.190
+!MESSAGE [Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:36:41.495
+!MESSAGE [Info]	[certificates] Removed 7 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:36:53.332
+!MESSAGE [Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:36:54.494
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:36:54.495
+!MESSAGE [Info]	[Semantic Search] Semantic search is disabled { reason: 'watchedFiles capability is not available' }
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:36:54.496
+!MESSAGE [Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:08.467
+!MESSAGE [Info]	[agentPrompt] Rendering fresh global context for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:08.468
+!MESSAGE [Info]	[fetchChat] Request 1e71d09a-37b1-40a9-8d9a-07bcc2755a76 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 7931.755400000024ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:13.915
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:13.917
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:18.740
+!MESSAGE [Info]	[ripgrep] Resolved ripgrep path: C:\Users\Tushar Dadgelwar\.cache\pkg\c06fa41e6fd7797bf5a2792d7d92f863d0053de673f60401971998f6b21b0fc8\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:23.002
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:26.241
+!MESSAGE [Info]	[fetchChat] Request e44ce7fc-97de-481b-8b95-ec38ad4017ee at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 7298.918799999985ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:30.579
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:30.580
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:39.205
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:39.206
+!MESSAGE [Info]	[fetchChat] Request e2cc9094-0e24-43c2-8f2c-d25c58a5cd79 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 10318.842499999999ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:44.232
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:44.233
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:52.939
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:52.940
+!MESSAGE [Info]	[fetchChat] Request e02573c0-f3e6-4f7b-a655-badea1ccb1c1 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 3206.4136999999755ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:57.348
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:40:57.349
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:04.722
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:05.474
+!MESSAGE [Info]	[fetchChat] Request 92b9064a-fa5a-4a5a-a44d-3d22667ba8e8 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 4359.646199999959ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:10.483
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:10.484
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:20.028
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:20.033
+!MESSAGE [Info]	[fetchChat] Request 0065e1eb-3e2e-4bc6-b917-0d6fe7158277 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 5391.276100000017ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:24.323
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:24.325
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:32.207
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:32.208
+!MESSAGE [Info]	[fetchChat] Request ebd2ec7d-df9e-4bdc-a69a-9d3fdf66d924 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 6668.998499999987ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:36.610
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:36.611
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:44.587
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:44.588
+!MESSAGE [Info]	[fetchChat] Request 71bd92c9-eaab-4ace-9788-219d4f6fa3ca at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 6527.501199999999ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:48.815
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:48.816
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:57.736
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:41:57.739
+!MESSAGE [Info]	[fetchChat] Request 2c045baa-06ca-4fcb-888c-86218e2fd39f at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 7495.775599999994ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:05.883
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:05.884
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:13.974
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:13.975
+!MESSAGE [Info]	[fetchChat] Request a2845d7d-e626-42b1-ab1e-bba0c85487dd at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2072.9818000000087ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:19.762
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:19.763
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:28.764
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:38.672
+!MESSAGE [Info]	[fetchChat] Request e26226d0-c1ad-4c57-9903-4f47f8d3dc63 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 14398.665300000052ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:43.951
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:43.952
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:52.739
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:42:55.659
+!MESSAGE [Info]	[fetchChat] Request b7b2a1d3-17c2-45b1-9bd0-a0b7e5b2b92c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 11529.51390000002ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:00.472
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:00.475
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:08.916
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:13.281
+!MESSAGE [Info]	[fetchChat] Request 2e35f049-68a8-4a39-9f83-a955e5ac203c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 8470.439899999998ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:17.609
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:17.611
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:26.007
+!MESSAGE [Info]	[fetchChat] Request 14a9fdf6-c1ae-4734-ab1c-5f5bde05f0b2 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 3407.096499999985ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:26.009
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:30.233
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:30.235
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:38.869
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:38.870
+!MESSAGE [Info]	[fetchChat] Request c7509da0-bcce-4f2c-bdc1-15c29006f774 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 12907.753099999973ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:43.020
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:43.022
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:51.725
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:51.727
+!MESSAGE [Info]	[fetchChat] Request 83cbbc45-931a-4ccf-84ce-af6c5c853886 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 8365.878499999992ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:56.719
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:43:56.720
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:05.101
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:05.102
+!MESSAGE [Info]	[fetchChat] Request 478a5d73-35e0-4d1f-89b3-cf7cd54fdf4f at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 10607.907399999967ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:09.274
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:09.274
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:17.681
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:17.683
+!MESSAGE [Info]	[fetchChat] Request 7eb648f7-49be-4769-905f-de02a16933ae at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1708.8935000000056ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:21.592
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:21.593
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:28.930
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:28.931
+!MESSAGE [Info]	[fetchChat] Request 9a72743f-b583-4ea0-a026-dab3233173cc at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1766.4003000000375ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:32.492
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:32.494
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:39.663
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:46.061
+!MESSAGE [Info]	[fetchChat] Request d5b2f58f-f12f-4265-aee0-f43a59cd640b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 9799.424500000023ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:50.069
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:50.070
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:57.161
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:44:57.162
+!MESSAGE [Info]	[fetchChat] Request 3eb5e422-ed71-4961-8a94-15d766c7eae2 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 4421.095700000005ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:00.751
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:00.752
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:08.113
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:08.118
+!MESSAGE [Info]	[fetchChat] Request 2e9f5c32-234a-4d39-929a-7b5b338d8d9b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 8280.789099999995ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:11.826
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:11.828
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:18.503
+!MESSAGE [Info]	[fetchChat] Request 52f354d5-190f-4008-9894-86a443cd74b7 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 5724.689400000032ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:18.504
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:21.797
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:21.798
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:28.631
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:45:38.910
+!MESSAGE [Info]	[fetchChat] Request b263def3-4bec-4553-9a4a-e8781dfa001f at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 29661.969299999997ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:46:03.814
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:46:03.815
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:46:20.127
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn 91bc95c2-a6bc-4cb9-b921-60edec07d4dd/c688c98f-63d8-4e54-a43f-980ce0b5cdba
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:46:20.128
+!MESSAGE [Info]	[fetchChat] Request e9de54f8-9e8e-4d25-87b8-aa98d8a24c7b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 3272.4647000000114ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:46:25.225
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-23 21:46:25.226
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+!SESSION 2025-12-24 23:49:40.008 -----------------------------------------------
+eclipse.buildId=4.37.0.20250905-1455
+java.version=25.0.1
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-24 23:49:56.316
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.lemminx.uber-jar 4 0 2025-12-24 23:49:56.553
+!MESSAGE bundle org.eclipse.lemminx.uber-jar:0.31.0 (612) Component descriptor entry 'OSGI-INF/*.xml' not found
+
+!ENTRY org.eclipse.core.resources 2 10035 2025-12-24 23:49:57.443
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-12-24 23:49:58.132
+!MESSAGE Logback config file: C:\Compony\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-24 23:50:07.886
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-24 23:50:07.890
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-24 23:50:07.933
+!MESSAGE [Info] Lsp agent started successfully.
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-12-24 23:50:08.069
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\Tushar Dadgelwar'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:14.076
+!MESSAGE [Info]	[lsp] GitHub Copilot Language Server 1.401.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:14.141
+!MESSAGE [Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:14.267
+!MESSAGE [Info]	[certificates] Removed 7 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:14.582
+!MESSAGE [Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:15.145
+!MESSAGE [Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:15.146
+!MESSAGE [Info]	[Semantic Search] Semantic search is disabled { reason: 'watchedFiles capability is not available' }
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:15.147
+!MESSAGE [Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:35.250
+!MESSAGE [Info]	[agentPrompt] Rendering fresh global context for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:38.296
+!MESSAGE [Info]	[fetchChat] Request 0e756e28-ef38-424c-999d-44f1c01cd55b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2974.346300000001ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:39.786
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:39.787
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:39.911
+!MESSAGE [Info]	[ripgrep] Resolved ripgrep path: C:\Users\Tushar Dadgelwar\.cache\pkg\c06fa41e6fd7797bf5a2792d7d92f863d0053de673f60401971998f6b21b0fc8\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:41.229
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:42.003
+!MESSAGE [Info]	[fetchChat] Request 07268fef-f661-4dd1-9b44-ac601e6d2450 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 774.2410000000018ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:42.269
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:42.270
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:42.897
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:43.634
+!MESSAGE [Info]	[fetchChat] Request 1e3208ce-9a39-4d4b-94e7-b0c673351217 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 739.9467000000004ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:44.342
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:44.342
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:45.037
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:46.621
+!MESSAGE [Info]	[fetchChat] Request 03200626-4e65-4ad0-834e-d4e88c28299c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1588.1229000000021ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:47.213
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:47.214
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:47.901
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:49.224
+!MESSAGE [Info]	[fetchChat] Request 71ce09d6-846f-4c8b-af8b-9d8b7126d121 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1324.6905000000042ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:50.069
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:50.070
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:50.749
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:53.720
+!MESSAGE [Info]	[fetchChat] Request 80c918f3-745f-4b58-b705-956b357a1481 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2976.072100000005ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:54.037
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:54.038
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:54.457
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:55.254
+!MESSAGE [Info]	[fetchChat] Request 3f824992-41f8-46d3-a260-91b7ccccdbc9 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 799.5164000000004ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:55.711
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:55.712
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:55.824
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:56.998
+!MESSAGE [Info]	[fetchChat] Request f23d2480-f697-407a-82bd-c05f5af6a982 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1180.6364999999932ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:57.319
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:57.319
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:57.412
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:58.308
+!MESSAGE [Info]	[fetchChat] Request 708259ea-1e8e-471c-b4dd-5f7e07ded5df at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 905.804200000006ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:59.598
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:59.599
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:50:59.735
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:00.620
+!MESSAGE [Info]	[fetchChat] Request f8c2a2e1-d1c3-4bbb-98a4-8e8354624355 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 904.9105999999956ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:01.442
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:01.443
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:01.530
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:05.336
+!MESSAGE [Info]	[fetchChat] Request 7b1c855c-ef48-4e30-be1a-2829cd353247 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 3827.8684000000067ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:05.923
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:05.923
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:05.998
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:08.161
+!MESSAGE [Info]	[fetchChat] Request d2426d03-6e97-49cc-a92f-e2257c30d2e5 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2178.658599999995ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:08.429
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:08.430
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:08.984
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:10.182
+!MESSAGE [Info]	[fetchChat] Request cd34b594-58f0-4ffe-997c-a1207d689d76 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1209.818499999994ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:11.860
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:11.861
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:12.421
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:14.057
+!MESSAGE [Info]	[fetchChat] Request f47201df-ddca-4609-a948-025873806997 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1649.6820999999982ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:14.594
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:14.594
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:14.671
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:18.688
+!MESSAGE [Info]	[fetchChat] Request 73458191-cc5f-42eb-a076-8bf99d92767e at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 4040.714500000002ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:19.337
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:19.337
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:19.875
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:21.009
+!MESSAGE [Info]	[fetchChat] Request e5064b67-097b-483e-a2c7-550f2e732d03 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1147.2283000000025ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:21.634
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:21.634
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:21.709
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:22.894
+!MESSAGE [Info]	[fetchChat] Request 9bf0f502-1699-4b19-bb89-5e6efe069faa at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1264.6081000000122ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:24.212
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:24.219
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:24.810
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:26.223
+!MESSAGE [Info]	[fetchChat] Request 130b7633-1071-4fab-8740-f7b1d6f575ad at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1421.5080000000016ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:27.514
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:27.515
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:28.038
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:29.351
+!MESSAGE [Info]	[fetchChat] Request 04235a38-e3f6-4a89-8d4c-99f1ec575284 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1326.056899999996ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:30.079
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:30.079
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:30.501
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:33.808
+!MESSAGE [Info]	[fetchChat] Request 1f4fcb20-f76f-46e9-91b7-e6514791c3b2 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 3319.343900000007ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:34.123
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:34.124
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:34.690
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:37.545
+!MESSAGE [Info]	[fetchChat] Request b2667c50-f215-4ddb-b891-806744166776 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2878.7908999999927ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:37.744
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:37.751
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:38.309
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:39.834
+!MESSAGE [Info]	[fetchChat] Request a04e0851-a005-400c-aef0-37bc083ed905 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1539.7243999999919ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:40.985
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:40.986
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:41.074
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:42.480
+!MESSAGE [Info]	[fetchChat] Request 943e9734-abb1-4e5f-8c24-8843ae544163 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1422.3647999999957ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:43.425
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:43.426
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:43.978
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:45.498
+!MESSAGE [Info]	[fetchChat] Request eceb50e9-9806-40aa-b938-0ca2d39124f4 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1532.1012000000046ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:46.114
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:46.115
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:46.206
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/8ff55ed6-cd8e-4b7a-ae22-fca4e160cdcf
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:49.776
+!MESSAGE [Info]	[fetchChat] Request 7fe1e7e2-185a-4b02-90ef-f036429f5aee at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 3594.452999999994ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:50.297
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:51:50.297
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:01.241
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:05.644
+!MESSAGE [Info]	[fetchChat] Request cf11a2f4-598b-4cf1-bb45-843033757a5d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 4507.243000000017ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:06.656
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:06.657
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:07.258
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-24 23:53:08.989
+!MESSAGE [Info] Document is null for editor: UploadDOToFranchiseMappingUtil.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-24 23:53:08.989
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Compony/hierarchycmp/src/com/c2lbiz/symbiosys/interfaces/hierarchycmp/util/UploadDOToFranchiseMappingUtil.java
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:09.960
+!MESSAGE [Info]	[fetchChat] Request 63f3c05d-8f8a-4c2e-a9c2-5ffa7dfea275 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2712.299299999984ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:12.153
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:12.153
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:12.682
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:14.114
+!MESSAGE [Info]	[fetchChat] Request 0d7726b8-4601-44c9-9533-5f2046989a07 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1413.872800000012ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:15.072
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:15.072
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:15.533
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:16.796
+!MESSAGE [Info]	[fetchChat] Request fa3021b5-560c-43aa-a822-b4ea99cb1717 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1280.2076000000234ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:17.188
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:17.188
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:17.705
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:20.953
+!MESSAGE [Info]	[fetchChat] Request 72fdd482-ef07-41db-8467-b8ecdf91aab9 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 3268.3723000000173ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:21.323
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:21.324
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:21.891
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:24.128
+!MESSAGE [Info]	[fetchChat] Request c8f535f6-ec37-4f8e-9475-aa27060a4945 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2258.7688999999955ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:24.487
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:24.488
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:24.597
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:26.252
+!MESSAGE [Info]	[fetchChat] Request 97c00788-1af7-4536-a4fd-aef9ef47ec24 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1716.9193000000087ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:26.938
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:26.938
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:27.458
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:29.340
+!MESSAGE [Info]	[fetchChat] Request ef47e062-7e03-4d23-879a-02be35ee5916 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1903.3502000000153ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:30.173
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:30.175
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:30.283
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:31.710
+!MESSAGE [Info]	[fetchChat] Request fcc02be3-c9c8-437c-b0ba-eb17a14938fe at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1553.8117999999959ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:31.825
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:31.825
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:31.923
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:34.672
+!MESSAGE [Info]	[fetchChat] Request 4d815dce-bae7-45e7-8490-04ff2883e11b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2859.5310000000172ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:34.914
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:34.914
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:35.053
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:36.551
+!MESSAGE [Info]	[fetchChat] Request 12347784-54e0-4594-8e58-d4134f05b761 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1628.5801999999967ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:36.672
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:36.672
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:36.766
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:38.705
+!MESSAGE [Info]	[fetchChat] Request 8046509d-ef63-4514-ab81-5480a4c5a25d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2033.166200000007ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:39.438
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:39.438
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:40.020
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:41.376
+!MESSAGE [Info]	[fetchChat] Request cf0222d5-da49-4178-ac61-a7a3459f8b12 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1381.8522999999986ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:42.826
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:42.826
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:42.940
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:44.314
+!MESSAGE [Info]	[fetchChat] Request ee99b239-7b06-41d2-9143-7456fe33b196 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1508.3141000000178ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:44.971
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:44.971
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:45.518
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:46.986
+!MESSAGE [Info]	[fetchChat] Request ca0f6820-024d-4167-b61a-d36ca7d5e0be at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1495.718200000003ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:48.499
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:48.499
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:49.046
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:50.471
+!MESSAGE [Info]	[fetchChat] Request b1afc1d6-efeb-4e00-bfb0-765b29407e17 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1455.8508999999904ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:52.722
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:52.723
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:53.300
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:54.481
+!MESSAGE [Info]	[fetchChat] Request b9a178f4-703c-4ad6-b5c1-3fe574d88622 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1216.4220999999961ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:55.780
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:55.780
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:55.913
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:58.218
+!MESSAGE [Info]	[fetchChat] Request f87fa6f4-c729-4697-9dba-18c0028b3934 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2416.1300999999803ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:58.537
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:58.538
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:53:59.035
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:00.657
+!MESSAGE [Info]	[fetchChat] Request 5481c1de-976e-4685-aa3d-65dada1da2aa at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1655.7654000000039ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:01.562
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:01.563
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:02.044
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:03.289
+!MESSAGE [Info]	[fetchChat] Request d1bb73bd-6c63-461c-b5d8-b3200231f4fa at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1277.90830000001ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:05.182
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:05.183
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:05.707
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:06.984
+!MESSAGE [Info]	[fetchChat] Request 460d6f8a-50c2-4397-8419-85176c26c18c at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1312.1027999999933ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:07.590
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:07.591
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:08.113
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:09.244
+!MESSAGE [Info]	[fetchChat] Request 912b2ddb-0627-4158-a33f-a9aba7c4b2b7 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1172.4376999999804ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:31.009
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:31.010
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:31.098
+!MESSAGE [Info]	[codeMapper] Selected model: gpt-4o-instant-apply-full-ft-v66, Token count: 4136 for file:///c%3A/Compony/hierarchycmpui/WebContent/scripts/hierarchyui/HierarchyMovementLogic_Sym2.js
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:43.830
+!MESSAGE [Info]	[fetchChat] Request 4ff8801c-8b4d-4e01-9776-d3e8e46528bf at <https://proxy.individual.githubcopilot.com/chat/completions> finished with 200 status after 12814.03720000002ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:53.678
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:54.818
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:54:56.358
+!MESSAGE [Info]	[fetchChat] Request 83d65cf7-8e26-4020-9988-ba7967395e88 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1766.5530000000144ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:29.687
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:29.687
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:29.821
+!MESSAGE [Info]	[codeMapper] Selected model: gpt-4o-instant-apply-full-ft-v66, Token count: 4949 for file:///c%3A/Compony/hierarchycmpui/WebContent/scripts/hierarchyui/NonHierMovementLogic_Sym2.js
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:30.532
+!MESSAGE [Info]	[fetchChat] Request cd683bce-7247-40e3-a455-3b97a1b9893d at <https://proxy.individual.githubcopilot.com/chat/completions> finished with 200 status after 834.6923999999999ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:39.457
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:40.185
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:41.461
+!MESSAGE [Info]	[fetchChat] Request 4b864492-a67e-462f-b41a-06561b5f01a4 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1453.6478999999817ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:42.472
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:42.558
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:42.719
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/55674799-2576-423e-8794-eed52114849a
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:55:45.622
+!MESSAGE [Info]	[fetchChat] Request 8fa69e74-d6a5-40d4-ae2e-340ea046ea9d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2951.3170999999857ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:56:03.540
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:56:03.929
+!MESSAGE [Info]	[fetchChat] Request a81a9912-f0e8-42e9-b6bd-26e19c679a65 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 512.2652000000235ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-24 23:56:04.146
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:10.070
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:27.379
+!MESSAGE [Info]	[fetchChat] Request 443ee7bc-a429-4a79-acc7-9fe3310354e4 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 17460.749700000044ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:28.695
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:28.696
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:29.406
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:31.539
+!MESSAGE [Info]	[fetchChat] Request cf10f450-5fb7-494f-8ac0-7e2f0a0cf693 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2193.510899999994ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:32.093
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:32.093
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:32.302
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:34.245
+!MESSAGE [Info]	[fetchChat] Request 802db6c6-a7fa-4983-b996-cdc5e6b0fb8f at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2214.7383999999147ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:34.488
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:34.488
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:34.717
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:36.277
+!MESSAGE [Info]	[fetchChat] Request d367c651-a26d-49e9-8ddc-1fa868439089 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1839.8220999999903ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:36.760
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:36.760
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:36.991
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:41.136
+!MESSAGE [Info]	[fetchChat] Request 80192431-353f-4f19-b7e6-9069b7636a85 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 4233.320299999905ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:41.431
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:41.431
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:41.633
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:44.597
+!MESSAGE [Info]	[fetchChat] Request f3169019-494c-4162-a0d7-d840f698c2ea at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 3172.2883000000147ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:44.862
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:44.862
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:45.104
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:48.547
+!MESSAGE [Info]	[fetchChat] Request cd50bdb0-2598-4dee-abce-4dbef65335d0 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 3701.7601000000723ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:49.723
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:49.723
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:49.990
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:56.553
+!MESSAGE [Info]	[fetchChat] Request 6dc9194e-8564-44cb-aa8f-2f269d40943e at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 6650.082500000019ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:56.978
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:56.979
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:57.645
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:00:59.753
+!MESSAGE [Info]	[fetchChat] Request 13e77214-d1b7-4800-8235-000451dc3ede at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 2192.973400000017ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:00.620
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:00.620
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:01.203
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:03.012
+!MESSAGE [Info]	[fetchChat] Request 0762d9fa-5edd-4a6f-8ffd-0cd1da52b054 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1888.108099999954ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:21.204
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:21.205
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:21.721
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:23.186
+!MESSAGE [Info]	[fetchChat] Request 06847483-8945-4293-9ae4-1a69948c469b at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1590.3135000000475ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:23.886
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:23.886
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:24.259
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:37.823
+!MESSAGE [Info]	[fetchChat] Request 23575bed-6ed6-433c-8fe3-c46a6d5bc4cb at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 13707.566099999938ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:43.210
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:43.210
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:44.353
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:45.901
+!MESSAGE [Info]	[fetchChat] Request 45e4fc86-8920-4b7d-ad1e-6b06772ca8b1 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1791.2428999999538ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:59.110
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:59.112
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:59.298
+!MESSAGE [Info]	[codeMapper] Selected model: gpt-4o-instant-apply-full-ft-v66, Token count: 4643 for file:///c%3A/Compony/hierarchycmpui/WebContent/scripts/hierarchyui/HierarchyMovementLogic_Sym2.js
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:01:59.987
+!MESSAGE [Info]	[fetchChat] Request d0be9a6d-a9e6-4035-9f29-be57b9c77b25 at <https://proxy.individual.githubcopilot.com/chat/completions> finished with 200 status after 868.9496999999974ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:10.574
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:11.265
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:12.869
+!MESSAGE [Info]	[fetchChat] Request 66e984e9-1b29-48f8-9e2b-ed80a1f8d986 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1812.3365000000922ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:27.805
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:27.806
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:27.989
+!MESSAGE [Info]	[codeMapper] Selected model: gpt-4o-instant-apply-full-ft-v66, Token count: 4500 for file:///c%3A/Compony/hierarchycmpui/WebContent/scripts/hierarchyui/NonHierMovementLogic_Sym2.js
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:28.195
+!MESSAGE [Info]	[fetchChat] Request 093fd57f-8502-42e9-afbb-e28aa4e953e0 at <https://proxy.individual.githubcopilot.com/chat/completions> finished with 200 status after 382.29810000001453ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:37.127
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:37.873
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:39.578
+!MESSAGE [Info]	[fetchChat] Request 3f521b32-c0c5-45f1-8e27-c9132cbd1725 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 1928.3929000000935ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:41.482
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [tool_calls]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:41.483
+!MESSAGE [Info]	[agentModePolicy] Auto-approval is enabled (not disabled by token envelope or group policy)
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:41.860
+!MESSAGE [Info]	[agentPrompt] Reusing cached global context from first turn for conversation/turn d6ece728-6324-4649-9fe8-7c7986fcb686/1f510d14-6c8a-411d-9f27-fc643c7be578
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:02:55.913
+!MESSAGE [Info]	[fetchChat] Request d6e821f0-f035-40d7-8f48-dc35f0d6aef2 at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 14191.208600000013ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:03:19.065
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:03:19.226
+!MESSAGE [Info]	[fetchChat] Request 931dc6b7-5b56-4448-ab80-29318fb7055d at <https://api.individual.githubcopilot.com/chat/completions> finished with 200 status after 864.9133999999613ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2025-12-25 00:03:19.397
+!MESSAGE [Info]	[streamMessages] message 0 returned. finish reason: [stop]
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-25 00:05:34.821
+!MESSAGE [Info] Document is null for editor: DocumentDetailsRender_Sym2.jsp
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2025-12-25 00:05:34.821
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Compony/hierarchycmpui/WebContent/jsp/hierarchyui/DocumentDetailsRender_Sym2.jsp
